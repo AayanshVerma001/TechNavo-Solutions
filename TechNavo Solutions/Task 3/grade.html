@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title> Student Grade Checker </title>
+        <style>
+            body {
+                 font-family: Arial , sans-serif;
+                  background-color: #f4f6f8;
+                  display: flex;
+                   justify-content: center;
+                   align-items: center;
+                   height: 100vh;
+                   margin: 0;
+
+            }
+            .container {
+                background-color: #ffffff;
+                padding: 25px 30px;
+                 border-radius: 8px;
+                 width: 320px;
+                  box-shadow: 0 4px  10px  rgba (0,0,0,0.1);
+                  text-align: center;
+
+            }
+
+            h2 {
+                 margin-bottom: 20px;
+                 color: #1e293b;
+
+
+            }
+            input  {
+                 width: 100%;
+                 padding: 10px;
+                  margin: 8px 0;
+                  font-size: 14px;
+            }
+            button {
+                 width: 100%;
+                 padding: 10px;
+                 margin-top: 10px;
+                  background-color: #1e293b;
+                  color:white;
+                   border: none;
+                   cursor: pointer;
+                   font-size: 15px;
+            }
+
+            button:hover {
+                background-color: #334155;
+
+            }
+            .result {
+                 margin-top: 15px;
+                 font-size: 15px;
+                  font-wieght: bold;
+            }
+             
+        </style>
+    </head>
+    <body>
+        <div class="conbtainer">
+            <h2>Student Grade Checker</h2>
+
+            <input type="text" id="name" placeholder="Enter Your name ">
+            <input type="text" id="marks" placeholder="Enter your marks  (0-100)">
+
+            <button onclick="checkGrade()">Check Grade </button>
+
+            <div class ="result" id="result"></div>
+        </div>
+
+
+
+
+        <script> 
+            function checkGrade(){
+                var name=document.getElementById("name").value;
+                var marks =document.getElementById("marks").value;
+                var grade="";
+                if (marks >=90 && marks <=100) {
+                    grade ="A" ;
+
+                } else if (marks >=75 && marks <=89) {
+                    grade ="B";
+                } else if ( marks >=60 && marks <=74) {
+                    grade ="C";
+
+                } else if (marks >=0 && marks <60) {
+                    grade ="Fail";
+                } else {
+                    grade ="Invalid Marks " ;
+                } 
+                document.getElementById("result").innerText ="Hello" + name+ ", your grade is " + grade;
+            }
+        </script>
+    </body>
+</html>
